@@ -1,0 +1,12 @@
+{
+  "rewrites": [
+    {
+      "source": "/timeliner",
+      "destination": "https://timeliner-tcgrowth.vercel.app/timeliner"
+    },
+    {
+      "source": "/timeliner/:path*",
+      "destination": "https://timeliner-tcgrowth.vercel.app/timeliner/:path*"
+    }
+  ]
+}
